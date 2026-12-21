@@ -61,9 +61,9 @@ object NuvioTokens {
         val compactCard = lg
         val sheet = xxl
         val dialog = Space.s28
-        val button = xl
+        val button = full
         val chip = full
-        val poster = lg
+        val poster = xl
         val avatar = full
         val playerPanel = xxl
     }
@@ -85,33 +85,33 @@ object NuvioTokens {
     object Opacity {
         const val invisible = 0f
         const val disabled = 0.38f
-        const val secondary = 0.70f
-        const val muted = 0.60f
-        const val selected = 0.15f
+        const val secondary = 0.72f
+        const val muted = 0.58f
+        const val selected = 0.16f
         const val hover = 0.08f
-        const val pressed = 0.12f
-        const val subtle = 0.06f
+        const val pressed = 0.14f
+        const val subtle = 0.07f
         const val medium = 0.52f
-        const val strong = 0.75f
-        const val overlayLight = 0.35f
-        const val overlayMedium = 0.56f
-        const val overlayHeavy = 0.82f
+        const val strong = 0.78f
+        const val overlayLight = 0.32f
+        const val overlayMedium = 0.58f
+        const val overlayHeavy = 0.86f
         const val visible = 1f
     }
 
     object Motion {
         const val instantMillis = 0
-        const val fastMillis = 150
-        const val normalMillis = 220
-        const val sheetEnterMillis = 300
-        const val sheetExitMillis = 250
-        const val slowMillis = 400
-        const val cinematicMillis = 700
+        const val fastMillis = 160
+        const val normalMillis = 260
+        const val sheetEnterMillis = 340
+        const val sheetExitMillis = 260
+        const val slowMillis = 440
+        const val cinematicMillis = 720
 
-        val standard: Easing = CubicBezierEasing(0.2f, 0f, 0f, 1f)
-        val emphasized: Easing = CubicBezierEasing(0.2f, 0f, 0f, 1f)
-        val decelerate: Easing = CubicBezierEasing(0f, 0f, 0f, 1f)
-        val accelerate: Easing = CubicBezierEasing(0.3f, 0f, 1f, 1f)
+        val standard: Easing = CubicBezierEasing(0.25f, 0.1f, 0.25f, 1f)
+        val emphasized: Easing = CubicBezierEasing(0.16f, 1f, 0.3f, 1f)
+        val decelerate: Easing = CubicBezierEasing(0f, 0f, 0.2f, 1f)
+        val accelerate: Easing = CubicBezierEasing(0.32f, 0f, 0.67f, 0f)
     }
 
     object Icon {

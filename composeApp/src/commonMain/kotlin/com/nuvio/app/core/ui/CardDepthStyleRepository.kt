@@ -8,9 +8,9 @@ import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 
-internal const val DefaultCardDepthEdgeStrength = 28
-internal const val DefaultCardDepthSheenStrength = 10
-internal const val DefaultCardDepthEdgeCoverage = 0
+internal const val DefaultCardDepthEdgeStrength = 22
+internal const val DefaultCardDepthSheenStrength = 8
+internal const val DefaultCardDepthEdgeCoverage = 18
 
 enum class NuvioCardDepthSurface {
     Posters,
@@ -22,7 +22,7 @@ enum class NuvioCardDepthSurface {
 
 @Serializable
 private data class StoredCardDepthStylePreferences(
-    val enabled: Boolean = false,
+    val enabled: Boolean = true,
     val edgeStrength: Int = DefaultCardDepthEdgeStrength,
     val sheenStrength: Int = DefaultCardDepthSheenStrength,
     val edgeCoverage: Int = DefaultCardDepthEdgeCoverage,
@@ -34,7 +34,7 @@ private data class StoredCardDepthStylePreferences(
 )
 
 data class CardDepthStyleUiState(
-    val enabled: Boolean = false,
+    val enabled: Boolean = true,
     val edgeStrength: Int = DefaultCardDepthEdgeStrength,
     val sheenStrength: Int = DefaultCardDepthSheenStrength,
     val edgeCoverage: Int = DefaultCardDepthEdgeCoverage,

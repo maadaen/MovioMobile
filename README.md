@@ -1,30 +1,40 @@
 <div align="center">
 
-  <img src="https://nuvio.tv/assets/nuvio-app-logo-wordmark.webp" alt="Nuvio" width="320" />
+  <h1>Movio</h1>
 
   <p>
-    A free, open-source media app for your phone, your desktop, and the TV you already own.
+    An Apple TV-inspired custom media streaming web and mobile application forked from
+    <a href="https://github.com/NuvioMedia/NuvioMobile">NuvioMedia/NuvioMobile</a>.
     <br />
-    Bring your own sources. Nuvio turns them into a library with artwork, ratings, subtitles, and your place saved on every screen.
+    Obsidian dark surfaces, frosted glass navigation, widescreen 16:9 shelves, and bring-your-own Stremio-compatible addons.
   </p>
-
-  [Website](https://nuvio.tv) · [GitHub releases](https://github.com/NuvioMedia/NuvioMobile/releases/latest) · [Support Nuvio](https://nuvio.tv/support)
 
 </div>
 
-## Get Nuvio Mobile
+## What's Customized in Movio
 
-- [Android on Google Play](https://play.google.com/store/apps/details?id=com.nuvio.app)
-- [Android APK](https://github.com/NuvioMedia/NuvioMobile/releases/latest)
-- iOS via AltStore or SideStore: add [this source URL](https://raw.githubusercontent.com/NuvioMedia/NuvioMobile/cmp-rewrite/store.json) in the app's Sources section, then install Nuvio.
-- iOS beta builds: add [the beta source URL](https://raw.githubusercontent.com/NuvioMedia/NuvioMobile/cmp-rewrite/store-beta.json) instead to get pre-releases as well.
+- **Movio Branding**: Updated Android & iOS display names to **Movio** (`composeApp`, `androidApp`, `iosApp`).
+- **Apple TV-Inspired Mobile Theme**:
+  - Pure obsidian `#000000` default dark palette with crisp `#F5F5F7` alabaster primary controls (`ThemeColors.kt`, `Tokens.kt`).
+  - Smooth cubic-bezier motion curves, pill buttons, and `16.dp` poster card radii.
+  - Default widescreen landscape card layout with clearlogos (`PosterCardStyleRepository.kt`) and subtle specular glass edge sheen (`CardDepthStyleRepository.kt`).
+  - Expanded Apple TV-style horizontal shelf margins (`HomeSectionLayout.kt`).
+- **Movio Web App (`web/`)**:
+  - Responsive Apple TV+-style streaming UI for desktop, TV, and mobile browsers.
+  - Full-bleed hero spotlight carousel, Continue Watching, Up Next, Top 10 Today, and genre shelves.
+  - Built-in HTML5 + HLS.js cinema player with frosted glass controls, captions toggle, speed control, PiP, and keyboard/remote shortcuts.
+  - Multi-profile `localStorage` state (separate watchlists & progress per profile).
+  - Live Stremio-compatible HTTP addon installer (`Addons & Sources`) supporting Cinemeta and custom manifests.
 
-## Build from source
+## Run Movio Web
 
 ```bash
-git clone https://github.com/NuvioMedia/NuvioMobile.git
-cd NuvioMobile
+python3 -m http.server 4173 --directory web
 ```
+
+Then open `http://localhost:4173` in your browser.
+
+## Build Mobile from Source
 
 ### Android
 
@@ -49,8 +59,9 @@ env NUVIO_IOS_DISTRIBUTION=full xcodebuild \
   build
 ```
 
-The shared app is built with Kotlin Multiplatform and Compose Multiplatform.
+The shared mobile app is built with Kotlin Multiplatform and Compose Multiplatform.
 
 ## License
 
-[GNU General Public License v3.0](./LICENSE)
+[GNU General Public License v3.0](./LICENSE) — forked from [NuvioMedia/NuvioMobile](https://github.com/NuvioMedia/NuvioMobile).
+
